@@ -1,0 +1,53 @@
+<body>
+
+    <div class="banner">
+    <ul class="nav-bar">
+        <li>
+            <a href="tezza" class="tezza">Tezza</a>
+        </li>
+        <li>
+            <a href="home">Home</a>
+        </li>
+        <li>
+            <a href="Contact">Contact</a>
+
+        </li>
+
+        <li>
+            <a href="About">About</a>
+        </li>
+    </ul>
+
+    
+    <div class="welcome">
+        <h1>
+           Find A Home<br>
+           That Fits You.
+        </h1>
+
+        <p>Looking for a new home? We are ready to help you<br>
+             find a home that matches your 
+            lifestyle and needs.</p>
+    <div class="get-started-button">
+       <a [routerLink] = "['/signup']" type="button">Get Started</a>
+
+
+    <div class="search-bar">
+    <div class="search-fields">
+        <h2 >Search for available properties</h2>
+        <input type="text" placeholder="Location">
+        <input type="text" placeholder="Property type (Apartments, villas etc )">
+        <input type="text" placeholder="Budget">
+       
+        <button type="submit" >Search Now</button>
+    </div>
+
+    <div *ngFor = "let listing of listings" class="fakelisting">
+        <h2>Location{{listing.location.city}}</h2>
+        <p>Rooms: {{listing.rooms}}</p>
+        <h3>Price: {{listing.price}}</h3>
+    </div>
+    
+
+
+    

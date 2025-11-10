@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.banner{
+  background-image: url('assets/frames-for-your-heart-mR1CIDduGLc-unsplash.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  width: 100%;
+  margin: 0%;
+}
+
+.nav-bar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+   
+  }
+  
+  .tezza{
+    margin-right: 40px;
+    margin-left: 70px;
+    font-weight: bold;
+    font-size: 25px;
+   
+  }
+  
+  li {
+    float: left;
+  }
+  
+  li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 24px 26px;
+    text-decoration: none;
+    font-size: 25px;
+  }
+  
+  /* Change the link color to #111 (black) on hover */
+  li a:hover {
+    background-color: black;
+    color: white;
+  }
+
+  .welcome{
+    margin: 5%;
+    margin-top: 30px;
+  }
+
+  h1{
+    margin-bottom: 40px;
+  }
+
+  p{
+    font-size: 25px;
+    margin-bottom: 40px;
+  }
+
+  .get-started-button a{
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 150px;
+    text-decoration: none;
+    padding: 20px 20px;
+    border-radius: 2px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 40px;
+
+  }
+
+  .get-started-button a:hover{
+    background-color: gray;
+  }
+
+  .search-bar{
+    position: relative;
+    display: flex;
+    width: 850px;
+    height: 150px;
+    background-color: white;
+    flex:start;
+    padding: 30px 15px;
+    margin-top: 150px;
+    transform: translateX(60%);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+  
+  }
+
+  .search-fields input{
+    padding: 10px;
+    margin-left: 12px;
+    border: 0.5px solid black;
+    border-radius: 3px;
+
+  }
+
+  .search-fields button{
+    background-color: black;
+    color: white;
+    display: inline-block;
+    padding: 10px 20px;
+    margin-left: 15px;
+    border: none;
+    cursor: pointer;
+
+  }
+
+  .search-fields button:hover{
+    background-color: gray;
+  }
+
+
+  h2{
+    margin-bottom: 15px;
+  }
